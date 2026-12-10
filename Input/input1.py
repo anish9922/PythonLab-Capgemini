@@ -15,6 +15,7 @@ MathsMarks = int(input("Enter Your Maths Marks: "))
 ScienceMarks = int(input("Enter Your Science Marks: "))
 EnglishMarks = int(input("Enter Your English Marks: "))
 
+
 TotalMarks = MathsMarks + ScienceMarks + EnglishMarks
 Percentage = (TotalMarks / 300) * 100
 
