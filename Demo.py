@@ -3,7 +3,7 @@
 empName = "Anish"
 dept = "IT"
 salary = 50000
-age = 30
+age = "22"
 location = "New York"
 isActive = True
 
@@ -23,3 +23,18 @@ if isExperience >=2 :
     print(fullName, "is eligible for new project.")
 else:
     print(fullName, "is not eligible for new project.")
+    
+# Implicit type conversion
+num1 = 10
+num2 = 10.5
+num = num1 + num2
+print(num)
+
+# Explicit TypeCasting
+
+currentAge = int(age) + 2
+print(currentAge)
+
+empid = "101"
+empid = int(empid)
+print(empid)
