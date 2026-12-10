@@ -35,6 +35,6 @@ print(num)
 currentAge = int(age) + 2
 print(currentAge)
 
-empid = "101"
+empid = "ID_101"
 empid = int(empid)
 print(empid)
