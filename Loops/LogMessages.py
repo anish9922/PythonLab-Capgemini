@@ -3,9 +3,8 @@ logs = [
     "INFO: Database Connected", 
     "ERROR: Database Connection Failed", 
     "WARNING: High Memory Usage", 
-    "INFO: Retry Started" 
-] 
-
+    "INFO: Retry Started"
+]
 for log in logs:
     print(log)
     

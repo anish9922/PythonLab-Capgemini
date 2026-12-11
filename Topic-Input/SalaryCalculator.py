@@ -27,6 +27,6 @@ print(f"Bonus Amount    : ₹{bonus_amount:.2f}")
 print(f"Total Salary    : ₹{total_salary:.2f}")
 print(f"Salary Status   : {status}")
 
-
+# checking the data type of the variables
 print(type(EmpName))
 print(type(emp_id))

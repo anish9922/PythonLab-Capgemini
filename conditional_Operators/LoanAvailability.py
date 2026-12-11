@@ -1,4 +1,4 @@
-# Loan Eligibility Checker
+# Loan Eligibility
 
 age = int(input("Enter Age: "))
 salary = float(input("Enter Monthly Salary: "))
