@@ -20,3 +20,13 @@ print("Second Largest Number: ", duplicateElement[-2])
 
 for num in duplicateElement:
     print(num, " : ", numbers.count(num))
+    
+
+'''
+num % 2 == 0 → Even number check
+append() → Add elements to a list
+set() → Remove duplicates
+sort() → Arrange numbers in ascending order
+count() → Count frequency of an element
+[-2] → Second last element (second largest after sorting)
+'''
