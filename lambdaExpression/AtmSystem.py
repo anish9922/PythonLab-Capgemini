@@ -11,7 +11,7 @@ def validate_pin():
             return True
         else:
             print("Incorrect PIN")
-
+    
     print("Account Blocked")
     return False
 
@@ -42,3 +42,26 @@ def check_balance():
 if validate_pin():
     withdraw()
     check_balance()
+    
+    '''
+    Concept	       |   Example
+Normal function	   |   def add(a, b):
+Default argument   |   def greet(name="Guest"):
+Positional argument|   add(10, 20)
+Keyword argument   |   add(a=10, b=20)
+Variable arguments |   def total(*args):
+
+Keyword variable   |
+arguments	       |   def details(**kwargs):
+
+Lambda	           |   lambda x: x * x
+Global variable	   |   global balance
+Multiple returns   |   return a, b
+
+Function with list |
+Function with      |   def find_even(numbers):
+
+dictionary	       |   def process(data):
+
+    '''
+    
