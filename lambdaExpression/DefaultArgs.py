@@ -6,4 +6,3 @@ def employee_details(name="Rahul", age=25, department="IT", salary=50000):
 
 employee_details()
 
-employee_details("Anish", 23, "Python Development", 40000)
