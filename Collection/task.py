@@ -9,8 +9,8 @@ for num in numbers:
     else:
         odd.append(num)
         
-print("Even Numbers: ", even)
-print("Odd Numbers: ", odd)
+print("Even Numbers : ", even)
+print("Odd Numbers  : ", odd)
 
 duplicateElement = list(set(numbers))
 print("Unique Number: ", duplicateElement)
