@@ -32,10 +32,10 @@ def check_status(cpu, memory, response):
 
 # 4 Display Report
 def display_report(cpu, memory, response, status):
-    print("\n----- Application Monitoring Report -----")
-    print("CPU Utilization:", cpu, "%")
-    print("Memory Utilization:", memory, "%")
-    print("Response Time:", response, "ms")
+    print("\n-----Monitoring Report -----")
+    print("CPU Utilization:", cpu)
+    print("Memory Utilization:", memory)
+    print("Response Time:", response)
     print("Application Status:", status)
 
 

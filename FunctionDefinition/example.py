@@ -30,7 +30,7 @@ def circle():
 print("Area of Circle:", circle())
 
 
-# # 4
-# def circle(radius):
-#     return 3.14 * radius ** 2
-# print("Area of Circle:", circle(5))
+# 4
+def circle(radius):
+    return 3.14 * radius ** 2
+print("Area of Circle:", circle(5))

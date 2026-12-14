@@ -14,6 +14,7 @@ for incident in incidents:
 
 print(f"Number of open incidents: {open_count}")
 
+# 3.	Count P1 incidents. 
 countP1 = 0
 for incident in incidents:
     if incident["priority"] == "P1":
