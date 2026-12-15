@@ -1,3 +1,4 @@
+# Writing Data to a File 
 file = open("student.txt", "w")
 file.write("Student Name: Anish\n")
 file.write("Course: Python\n")
