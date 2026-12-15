@@ -1,7 +1,5 @@
 # Lab 7: Functions 
 # 1.	Write classify_priority (impact, urgency) that returns P1 to P4  
-# 2.	Write sla_hours (priority, kind="resolution") with a default argument. 
-# 3.	Sort a list of ticket dictionaries by priority using sorted (..., key=lambda t: t["priority"]). 
 
 def classify_priority(impact, urgency):
     if impact == "high" and urgency == "high":
