@@ -17,4 +17,12 @@
 # print(50000*0.20)
 
 # print(3000*0.18)
-print(10000*0.15)
+# print(10000*0.15)
+# print(list(range(5, 0, -2)))
+
+
+# for i in range(1, 5):
+#     for j in range(i):
+#         print("*", end="")
+
+print("level" == "level"[::-1])
